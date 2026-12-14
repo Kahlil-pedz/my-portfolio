@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kahlil Gibran | IT Portfolio</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@500;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav id="navbar">
+        <div class="logo">My<span>.portfolio</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#journal">Journal</a></li>
+            <li><a href="#certificates">Certificates</a></li>
+            <li><a href="#photos">Gallery</a></li>
+        </ul>
+        <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <p class="greeting">Hello, World! I am</p>
+            <h1>Kahlil Gibran <span class="highlight">Pedtucasan</span></h1>
+            <h2>IT Student | Holy Cross of Davao College</h2>
+            <p class="hero-desc">Welcome to my digital portfolio. This website documents my learning journey, reflections, and experiences from the 2026 Educational Tour.</p>
+            <div class="hero-btns">
+                <a href="#journal" class="btn btn-primary">Explore My Work</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="pic.jpg" alt="Kahlil Gibran">
+            <div class="image-overlay"></div>
+            <div class="glow-effect"></div>
+        </div>
+    </header>
+
+        <!-- Journal Entries Section -->
+    <section id="journal" class="container">
+        <h2 class="section-title">Journal Entries</h2>
+        <p class="section-subtitle">Documenting my learning and experiences during the educational tour.</p>
+        
+        <div class="grid-layout">
+            <!-- Journal Card 1 -->
+            <div class="card journal-trigger">
+                <div class="journal-images">
+                    <!-- IDINAGDAG: onclick="openJournalLightbox(this)" -->
+                    <img src="mata journal.jpg" alt="MATA Technologies" onclick="openJournalLightbox(this)">
+                    <img src="mariosoft journal.jpg" alt="Mariosoft Solutions" onclick="openJournalLightbox(this)">
+                </div>
+                
+                <div class="card-icon"><i class="fas fa-building"></i></div>
+                <h3>Day 1 - MATA TECHNOLOGIES INC & MARIOSOFT SOLUTIONS INC</h3>
+                <p>Our tour started with MATA Technologies Inc., where we experienced 360 virtual maps, virtual tours, and Meta services, including ASIC 3D Scanning and the Apple Vision Pro app. Next, we visited Mariosoft Solutions to learn about software design and programming. We explored their Accounting Systems (POS), Lending Systems, Payroll, and how they use Agile and Waterfall methodologies in real-world projects.</p>
+            </div>
+            
+            <!-- Journal Card 2 -->
+            <div class="card journal-trigger">
+                <div class="journal-images">
+                    <!-- IDINAGDAG: onclick="openJournalLightbox(this)" -->
+                    <img src="cubeworks journal.jpg" alt="Cubeworks" onclick="openJournalLightbox(this)">
+                    <img src="sansan journal.jpg" alt="Sansan" onclick="openJournalLightbox(this)">
+                </div>
+
+                <div class="card-icon"><i class="fas fa-robot"></i></div>
+                <h3>Day 2 - CUBEWORKS TECHNOLOGY CONSULTING AND SOLUTIONS, INC & SANSAN GLOBAL DEVELOPMENT CENTER, INC</h3>
+                <p>Today we visited Cubeworks, an AI solution provider. We learned about their Industrial IoT (IIoT), Telemetry, Document management, SCADA control rooms, and MQTT Architecture. In the afternoon, we went to Sansan Global Development Center. We observed how they manage corporate tech solutions, data processes, and global development operations.</p>
+            </div>
+            
+            <!-- Journal Card 3 -->
+            <div class="card journal-trigger">
+                <div class="journal-images">
+                    <!-- IDINAGDAG: onclick="openJournalLightbox(this)" -->
+                    <img src="rivan journal.jpg" alt="Rivan IT" onclick="openJournalLightbox(this)">
+                    <img src="pagasa journal.jpg" alt="PAGASA" onclick="openJournalLightbox(this)">
+                </div>
+
+                <div class="card-icon"><i class="fas fa-network-wired"></i></div>
+                <h3>Day 3 - RIVAN IT CEBU & PAGASA VISAYAS PLANETARIUM</h3>
+                <p>On our final day of tours, we visited Rivan IT Solutions and explored their computer laboratory setup, learning about hardware infrastructure and networking. We ended the educational tour at the PAGASA Visayas Planetarium, learning about climate, weather, and the automated weather stations (AWS) used to monitor meteorological data.</p>
+            </div>
+        </div>
+    </section>
+
+        <!-- Certificates Section -->
+    <section id="certificates" class="container bg-alt">
+        <h2 class="section-title">Certificates</h2>
+        <p class="section-subtitle">Proof of completion and participation.</p>
+        
+        <div class="grid-layout">
+            <!-- Certificate Card 1 -->
+            <div class="card cert-card">
+                <div class="cert-image-placeholder">
+                    <!-- IDINAGDAG: onclick="openJournalLightbox(this)" -->
+                    <img src="certificate.jpg" alt="Educational Tour Completion Certificate" onclick="openJournalLightbox(this)">
+                </div>
+                <h3>Educational Tour Completion</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photos Section -->
+    <section id="photos" class="container">
+        <h2 class="section-title">Tour Gallery</h2>
+        <p class="section-subtitle">Memories captured during the trip</p>
+
+        <!-- Category filters -->
+        <div class="gallery-filters">
+            <button class="filter-btn active" data-filter="tech">Tech Company Visits</button>
+            <button class="filter-btn" data-filter="group">Group Photos</button>
+        </div>
+        
+        <div class="gallery">
+            <!-- 1st: MATA Technologies -->
+            <figure class="photo-card" data-category="tech">
+                <img src="Mata Company.jpg" alt="MATA Technologies Notes" class="gallery-item">
+                <figcaption>
+                    <h3> MATA TECHNOLOGIES INC</h3>
+                    <p><strong>Learnings:</strong> 360 experiences, virtual maps, virtual tour, and META services. We also saw the ASIC 3D Scanning, DJI Virtual drone (Mavic 4 Pro), and tested out the Apple Vision Pro app.</p>
+                </figcaption>
+            </figure>
+
+            <!-- 2nd: Mariosoft Solutions -->
+            <figure class="photo-card" data-category="tech">
+                <img src="Mariosoft company.jpg" alt="Mariosoft Solutions Notes" class="gallery-item">
+                <figcaption>
+                    <h3> MARIOSOFT SOLUTIONS INC</h3>
+                    <p><strong>Learnings:</strong> Understanding designing, programming, and planning. We explored Retail accounting systems (POS), Lending Systems, Gasoline POS, Payroll Systems, and Agile/Waterfall methodologies.</p>
+                </figcaption>
+            </figure>
+
+            <!-- 3rd: Cubeworks -->
+            <figure class="photo-card" data-category="tech">
+                <img src="cubeworks company.jpg" alt="Cubeworks Presentation" class="gallery-item">
+                <figcaption>
+                    <h3> CUBEWORKS TECHNOLOGY CONSULTING AND SOLUTIONS INC</h3>
+                    <p><strong>Learnings:</strong> AI Solution provider with CubeIoT, SynTag, and IIoT Telekinesis. We learned about Document management, SCADA control rooms, MQTT Architecture, and AI automation systems for web development.</p>
+                </figcaption>
+            </figure>
+
+            <!-- 4th: Sansan -->
+            <figure class="photo-card" data-category="tech">
+                <img src="sansan company.jpg" alt="Sansan Introduction" class="gallery-item">
+                <figcaption>
+                    <h3> SANSAN GLOBAL DEVELOPMENT CENTER INC</h3>
+                    <p><strong>Learnings:</strong> An introduction to Sansan's operations. We observed how they manage corporate tech solutions, development processes, and data management for businesses.</p>
+                </figcaption>
+            </figure>
+
+            <!-- 5th: Rivan (IT Lab Visit) -->
+            <figure class="photo-card" data-category="tech">
+                <img src="rivan company.jpg" alt="Rivan IT Lab Group Photo" class="gallery-item">
+                <figcaption>
+                    <h3> RIVAN IT CEBU</h3>
+                    <p><strong>Learnings:</strong> We explored their computer laboratory setup, learning about hardware infrastructure, networking, and how IT solutions are deployed for different clients.</p>
+                </figcaption>
+            </figure>
+
+            <!-- 6th: PAGASA -->
+            <figure class="photo-card" data-category="tech">
+                <img src="PAGASA company.jpg" alt="PAGASA Visayas Planetarium" class="gallery-item">
+                <figcaption>
+                    <h3> PAGASA VISAYAS PLANETARIUM</h3>
+                    <p><strong>Learnings:</strong> Climate and weather. We learned about instruments like the Barometer, Thermograph, Hygrometer, Pyranometer, and Campbell Stokes. We also learned about the Automatic Weather Station (AWS) and how it programs, collects, and monitors data like humidity, wind, and solar radiation.</p>
+                </figcaption>
+            </figure>
+
+            <!-- Group Photo 1 -->
+            <figure class="photo-card" data-category="group">
+                <img src="CEBU AIRPORT.jpg" alt="Group Photo Cebu" class="gallery-item">
+                <figcaption>
+                    <h3>CEBU AIRPORT</h3>
+                    <p><strong>Memories:</strong>  Arrived safely at Mactan-Cebu International Airport, ready and excited for the start of our educational tour </p>
+                </figcaption>
+            </figure>
+
+            <!-- Group Photo 2 -->
+            <figure class="photo-card" data-category="group">
+                <img src="anjo world.jpg" alt="anjo" class="gallery-item">
+                <figcaption>
+                    <h3> ANJO WORLD</h3>
+                    <p><strong>Memories:</strong>  Enjoyed the thrilling rides and attractions at Anjo World theme park with my classmates. A fun break after our tech company tours</p>
+                </figcaption>
+            </figure>
+
+            <!-- Group Photo 3 -->
+            <figure class="photo-card" data-category="group">
+                <img src="Basilica Minore del Santo Niño.jpg" alt="Dinner Group Photo" class="gallery-item">
+                <figcaption>
+                    <h3> SANTO NIÑO CHURCH </h3>
+                    <p><strong>Memories:</strong> Visited the historic Basilica to see the famous Santo Niño image. A peaceful and meaningful stop during our Cebu tour.</p>
+                </figcaption>
+            </figure>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <h2>Kahlil Gibran<span>.dev</span></h2>
+            <p> Kahlil Gibran G. Pedtucasan. College of Engineering and Technology - IT Department.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
